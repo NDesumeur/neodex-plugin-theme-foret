@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themeforet",
+  "name": "Thème Forêt enchantée",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "foret",
+      "name": "Forêt enchantée",
+      "style": "foret",
+      "hue": 120,
+      "sat": 32,
+      "accent": "#b6e36b",
+      "light": "#f2e3a0",
+      "third": "#ffb347",
+      "lift": 2,
+      "about": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond."
+    }
+  ]
+}
