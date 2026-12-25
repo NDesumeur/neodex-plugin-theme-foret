@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeforet",
   "name": "Thème Forêt enchantée",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#f2e3a0",
       "third": "#ffb347",
       "lift": 2,
-      "about": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond."
+      "about": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond.",
+      "css": "foret.css",
+      "taskbar": "foret-barre.css"
     }
   ]
 }
