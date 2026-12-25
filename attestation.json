@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeforet",
   "repo": "NDesumeur/neodex-plugin-theme-foret",
-  "version": "1.0.0",
-  "sha256": "9b9e72515c930c39b995201b72ac28adc6281f29c07126a1ba25990b488a3702",
-  "approvedAt": "2026-11-22T19:05:25.595Z",
+  "version": "1.1.0",
+  "sha256": "4d922b303d260d38f4c5f2865d14b49938d809bfdb5a50975e6cb8b38991fa50",
+  "approvedAt": "2026-12-25T02:28:41.716Z",
   "neobase": ">=4.1.0",
-  "signature": "JMaEpTTy7PDg8OFTiZEH4Z9VUWmfGLi669dk22bYMeR7NkaYjixK/B8xGDxJOT0vbLict+sg+KthH30h1J7PDw=="
+  "signature": "WUkZbaXoigZ3POL5qIqvZUVix24+yqakudKkzwLCUJ1td1Feoexxi6n773vOxD1OC3/sX7qdQO/m95DgjhWQAA=="
 }
